@@ -2,7 +2,7 @@
 
 import { Facebook, Twitter, Instagram, ChevronRight } from "lucide-react";
 import Button from "@/app/components/Button";
-import { Input } from "@/app/components/Input/page";
+import { Input } from "@/app/components/Input";
 import Link from "next/link";
 
 const quickLinks = [
