@@ -2,7 +2,7 @@
 
 import { MapPin } from "lucide-react";
 import { Card } from "@/app/components/Card";
-import { Input } from "@/app/components/Input/page";
+import { Input } from "@/app/components/Input";
 import Button from "@/app/components/Button";
 
 export default function ContactSection() {
